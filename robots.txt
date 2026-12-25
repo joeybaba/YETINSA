@@ -1,8 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /css/
-Disallow: /js/
-Disallow: /data/
-Disallow: /components/
 
-Sitemap: https://www.yetinsa.com/sitemap.xml
+Sitemap: https://joeybaba.github.io/YETINSA/sitemap.xml

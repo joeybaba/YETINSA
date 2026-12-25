@@ -1,71 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-  <!-- 主页 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.yetinsa.com/</loc>
-    <lastmod>2025-01-11</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://joeybaba.github.io/YETINSA/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-
-  <!-- 产品页面 -->
   <url>
-    <loc>https://www.yetinsa.com/#products</loc>
-    <lastmod>2025-01-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- 应用场景页面 -->
-  <url>
-    <loc>https://www.yetinsa.com/#solutions</loc>
-    <lastmod>2025-01-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- 热门产品页面 -->
-  <url>
-    <loc>https://www.yetinsa.com/#about</loc>
-    <lastmod>2025-01-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- 公司简介页面 -->
-  <url>
-    <loc>https://www.yetinsa.com/#company</loc>
-    <lastmod>2025-01-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- 隐私政策页面 -->
-  <url>
-    <loc>https://www.yetinsa.com/privacy-policy.html</loc>
-    <lastmod>2025-01-11</lastmod>
+    <loc>https://joeybaba.github.io/YETINSA/privacy-policy.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-
-  <!-- 服务条款页面 -->
   <url>
-    <loc>https://www.yetinsa.com/terms-of-service.html</loc>
-    <lastmod>2025-01-11</lastmod>
+    <loc>https://joeybaba.github.io/YETINSA/terms-of-service.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-
-  <!-- Cookie政策页面 -->
   <url>
-    <loc>https://www.yetinsa.com/cookie-policy.html</loc>
-    <lastmod>2025-01-11</lastmod>
+    <loc>https://joeybaba.github.io/YETINSA/cookie-policy.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-
 </urlset>

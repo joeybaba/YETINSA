@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 64" role="img" aria-labelledby="title">
+  <title id="title">YETINSA</title>
+  <defs>
+    <linearGradient id="dim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dde4ee"/>
+      <stop offset="1" stop-color="#c8d3e1"/>
+    </linearGradient>
+    <linearGradient id="lit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb85c"/>
+      <stop offset="0.45" stop-color="#ff8a1f"/>
+      <stop offset="1" stop-color="#f25c00"/>
+    </linearGradient>
+    <pattern id="grid" width="9.2" height="9.2" patternUnits="userSpaceOnUse" x="5" y="1.0">
+      <rect width="6.8" height="6.8" rx="1.6" fill="url(#dim)"/>
+    </pattern>
+    <g id="px">
+      <rect width="6.8" height="6.8" rx="1.6" fill="url(#lit)"/>
+      <rect x="1.5" y="1.4" width="2.6" height="2.6" rx="0.9" fill="#fff" opacity="0.45"/>
+    </g>
+    <filter id="glow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="1.7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="5" y="1.0" width="338.0" height="62.0" fill="url(#grid)"/>
+  <g filter="url(#glow)">
+    <use href="#px" x="5.0" y="1.0"/>
+    <use href="#px" x="41.8" y="1.0"/>
+    <use href="#px" x="5.0" y="10.2"/>
+    <use href="#px" x="41.8" y="10.2"/>
+    <use href="#px" x="14.2" y="19.4"/>
+    <use href="#px" x="32.6" y="19.4"/>
+    <use href="#px" x="23.4" y="28.6"/>
+    <use href="#px" x="23.4" y="37.8"/>
+    <use href="#px" x="23.4" y="47.0"/>
+    <use href="#px" x="23.4" y="56.2"/>
+    <use href="#px" x="60.2" y="1.0"/>
+    <use href="#px" x="69.4" y="1.0"/>
+    <use href="#px" x="78.6" y="1.0"/>
+    <use href="#px" x="87.8" y="1.0"/>
+    <use href="#px" x="97.0" y="1.0"/>
+    <use href="#px" x="60.2" y="10.2"/>
+    <use href="#px" x="60.2" y="19.4"/>
+    <use href="#px" x="60.2" y="28.6"/>
+    <use href="#px" x="69.4" y="28.6"/>
+    <use href="#px" x="78.6" y="28.6"/>
+    <use href="#px" x="87.8" y="28.6"/>
+    <use href="#px" x="60.2" y="37.8"/>
+    <use href="#px" x="60.2" y="47.0"/>
+    <use href="#px" x="60.2" y="56.2"/>
+    <use href="#px" x="69.4" y="56.2"/>
+    <use href="#px" x="78.6" y="56.2"/>
+    <use href="#px" x="87.8" y="56.2"/>
+    <use href="#px" x="97.0" y="56.2"/>
+    <use href="#px" x="115.4" y="1.0"/>
+    <use href="#px" x="124.6" y="1.0"/>
+    <use href="#px" x="133.8" y="1.0"/>
+    <use href="#px" x="143.0" y="1.0"/>
+    <use href="#px" x="152.2" y="1.0"/>
+    <use href="#px" x="133.8" y="10.2"/>
+    <use href="#px" x="133.8" y="19.4"/>
+    <use href="#px" x="133.8" y="28.6"/>
+    <use href="#px" x="133.8" y="37.8"/>
+    <use href="#px" x="133.8" y="47.0"/>
+    <use href="#px" x="133.8" y="56.2"/>
+    <use href="#px" x="170.6" y="1.0"/>
+    <use href="#px" x="170.6" y="10.2"/>
+    <use href="#px" x="170.6" y="19.4"/>
+    <use href="#px" x="170.6" y="28.6"/>
+    <use href="#px" x="170.6" y="37.8"/>
+    <use href="#px" x="170.6" y="47.0"/>
+    <use href="#px" x="170.6" y="56.2"/>
+    <use href="#px" x="189.0" y="1.0"/>
+    <use href="#px" x="225.8" y="1.0"/>
+    <use href="#px" x="189.0" y="10.2"/>
+    <use href="#px" x="198.2" y="10.2"/>
+    <use href="#px" x="225.8" y="10.2"/>
+    <use href="#px" x="189.0" y="19.4"/>
+    <use href="#px" x="207.4" y="19.4"/>
+    <use href="#px" x="225.8" y="19.4"/>
+    <use href="#px" x="189.0" y="28.6"/>
+    <use href="#px" x="207.4" y="28.6"/>
+    <use href="#px" x="225.8" y="28.6"/>
+    <use href="#px" x="189.0" y="37.8"/>
+    <use href="#px" x="216.6" y="37.8"/>
+    <use href="#px" x="225.8" y="37.8"/>
+    <use href="#px" x="189.0" y="47.0"/>
+    <use href="#px" x="225.8" y="47.0"/>
+    <use href="#px" x="189.0" y="56.2"/>
+    <use href="#px" x="225.8" y="56.2"/>
+    <use href="#px" x="253.4" y="1.0"/>
+    <use href="#px" x="262.6" y="1.0"/>
+    <use href="#px" x="271.8" y="1.0"/>
+    <use href="#px" x="281.0" y="1.0"/>
+    <use href="#px" x="244.2" y="10.2"/>
+    <use href="#px" x="244.2" y="19.4"/>
+    <use href="#px" x="253.4" y="28.6"/>
+    <use href="#px" x="262.6" y="28.6"/>
+    <use href="#px" x="271.8" y="28.6"/>
+    <use href="#px" x="281.0" y="37.8"/>
+    <use href="#px" x="281.0" y="47.0"/>
+    <use href="#px" x="244.2" y="56.2"/>
+    <use href="#px" x="253.4" y="56.2"/>
+    <use href="#px" x="262.6" y="56.2"/>
+    <use href="#px" x="271.8" y="56.2"/>
+    <use href="#px" x="317.8" y="1.0"/>
+    <use href="#px" x="308.6" y="10.2"/>
+    <use href="#px" x="327.0" y="10.2"/>
+    <use href="#px" x="299.4" y="19.4"/>
+    <use href="#px" x="336.2" y="19.4"/>
+    <use href="#px" x="299.4" y="28.6"/>
+    <use href="#px" x="336.2" y="28.6"/>
+    <use href="#px" x="299.4" y="37.8"/>
+    <use href="#px" x="308.6" y="37.8"/>
+    <use href="#px" x="317.8" y="37.8"/>
+    <use href="#px" x="327.0" y="37.8"/>
+    <use href="#px" x="336.2" y="37.8"/>
+    <use href="#px" x="299.4" y="47.0"/>
+    <use href="#px" x="336.2" y="47.0"/>
+    <use href="#px" x="299.4" y="56.2"/>
+    <use href="#px" x="336.2" y="56.2"/>
+  </g>
+</svg>
